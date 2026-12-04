@@ -1,0 +1,6 @@
+.experienciaGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.experienciaGrid fieldset{border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}
+.experienciaGrid legend{font-weight:700;padding:0 5px}
+#experienciaForm label{display:block;color:var(--muted);margin:10px 0}
+#experienciaForm input,#experienciaForm select,#experienciaForm textarea{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text)}
+#experienciaGuardado{display:inline-block;color:var(--muted);margin:10px}

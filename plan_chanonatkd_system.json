@@ -1,0 +1,571 @@
+{
+  "updated_at": "2026-12-03",
+  "nivel": "ChanonaTKD System",
+  "ciclo": "Entrenamiento semanal",
+  "enfoque_corto": "Cada práctica cuenta.",
+  "enfoque": "ChanonaFlex: lunes a sábado según tu nivel. Isométrico activo: lunes, miércoles y viernes. Pateo técnico: lunes y miércoles / martes y jueves. Poomsae: lunes a sábado.",
+  "chanonaflexDias": "Depende de la pestaña asignada por el Profesor Chanona",
+  "isometricoDias": "Depende de la pestaña asignada por el Profesor Chanona",
+  "pateoDias": "Pateo principiante dentro de Principiantes / pateo común en la pestaña Pateo",
+  "poomsaeDias": "Solo si el Profesor Chanona te asignó trabajo de Poomsae",
+  "chanonaflex": [],
+  "isometrico": [],
+  "pateoTecnico": [],
+  "poomsae": [],
+  "indicacionesExtras": [
+    "Usa solamente la pestaña que Bryan te indique."
+  ],
+  "apuntes": [
+    "Trabaja solamente la pestaña que el Profesor Chanona te haya asignado.",
+    "Si el Profesor Chanona te indica combinar dos pestañas, respeta ese orden.",
+    "No cambies de nivel por tu cuenta.",
+    "Cuida técnica, control y continuidad antes de buscar mayor dificultad."
+  ],
+  "notasFinales": [
+    "Entrena con calma, técnica limpia y constancia.",
+    "Este sistema está organizado por niveles para que avances sin saltarte pasos."
+  ],
+  "sistemaTabs": [
+    {
+      "id": "principiantes",
+      "titulo": "Principiantes",
+      "subtitulo": "Base suave / adaptación",
+      "descripcion": "",
+      "recomendacion": "",
+      "frecuencias": [
+        "Calentamiento: antes de cada entrenamiento.",
+        "ChanonaFlex: lunes, miércoles y viernes / martes, jueves y sábado.",
+        "Isométrico activo: lunes, miércoles y viernes.",
+        "Pateo técnico: lunes y miércoles / martes y jueves."
+      ],
+      "calentamientoTitulo": "Calentamiento",
+      "calentamiento": [
+        {
+          "titulo": "Lubricacion - ChanonaTKD",
+          "dia": "Antes de cada entrenamiento",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Preparar articulaciones, movilidad general y cuerpo completo antes de iniciar el trabajo fuerte.",
+          "reps": "antes de cada entrenamiento"
+        }
+      ],
+      "chanonaflexDias": "ESTIRAMIENTO INICIAL CON BLOQUE: LUNES - MIÉRCOLES - VIERNES / CHANONAFLEX CON SILLA: MARTES - JUEVES - SÁBADO",
+      "isometricoDias": "LUNES - MIÉRCOLES - VIERNES / NIVEL 1 SUAVE",
+      "pateoDias": "Lunes y miércoles / Martes y jueves",
+      "poomsaeDias": "NO ASIGNADO EN ESTE NIVEL",
+      "chanonaflex": [
+        {
+          "titulo": "Estiramiento inicial con bloque",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Abrir movilidad y flexibilidad de forma progresiva usando bloque.",
+          "reps": "1 vez / según video"
+        },
+        {
+          "titulo": "Chanonaflex - Con silla",
+          "dia": "MARTES - JUEVES - SÁBADO",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Trabajar flexibilidad con apoyo de silla para cuidar postura y control.",
+          "reps": "1 vez / según video"
+        }
+      ],
+      "isometrico": [
+        {
+          "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "GLÚTEO",
+            "FUERZA",
+            "CADERA"
+          ]
+        },
+        {
+          "titulo": "Isométrico Activo - Yop Chagui - Nivel 1",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "YOP CHAGUI",
+            "NIVEL 1"
+          ]
+        },
+        {
+          "titulo": "Isométrico Activo - Ap Chagui - Nivel 1",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "AP CHAGUI",
+            "NIVEL 1"
+          ]
+        }
+      ],
+      "pateoTecnico": [
+        {
+          "titulo": "Ap + Extensión",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Lunes y miércoles",
+          "reps": "7 repeticiones por pierna / 2 series / 45 segundos de descanso",
+          "enfoque": "Cuida la técnica, la alineación y el control durante cada repetición."
+        },
+        {
+          "titulo": "Ap Chagui 3 niveles",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Lunes y miércoles",
+          "reps": "10 repeticiones por pierna / 4 series / 35 segundos de descanso",
+          "enfoque": "Cuida la técnica, la alineación y el control durante cada repetición."
+        },
+        {
+          "titulo": "Ap Chagui acostado",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Martes y jueves",
+          "reps": "5 repeticiones por pierna / 2 series / 45 segundos de descanso",
+          "enfoque": "Cuida la técnica, la alineación y el control durante cada repetición."
+        },
+        {
+          "titulo": "Ap Chagui sentado",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Martes y jueves",
+          "reps": "4 a 5 repeticiones por pierna / 2 series / 75 segundos de descanso",
+          "enfoque": "Cuida la técnica, la alineación y el control durante cada repetición."
+        }
+      ],
+      "poomsae": [],
+      "clasesGrabadas": [],
+      "indicacionesExtras": [
+        "Revisa el trabajo nuevo de poomsae y pateo que tienes en sus respectivas pestañas."
+      ],
+      "notasFinales": [
+        "¡Muy buen trabajo esta semana! Ahora tienes clases de flexibilidad, pateo y poomsae organizadas por separado para entrenar con una estructura clara, incluso si dispones de poco tiempo.",
+        "Coméntame cualquier inconveniente para resolverlo a la brevedad. ¡Disfruta de tu entrenamiento!"
+      ]
+    },
+    {
+      "id": "intermedios",
+      "titulo": "Intermedios",
+      "subtitulo": "Flexibilidad + fuerza de base",
+      "descripcion": "",
+      "recomendacion": "",
+      "frecuencias": [
+        "Calentamiento: antes de cada entrenamiento.",
+        "ChanonaFlex: lunes, miércoles y viernes / martes, jueves y sábado.",
+        "Isométrico activo: lunes, miércoles y viernes."
+      ],
+      "calentamientoTitulo": "Calentamiento y activación",
+      "calentamiento": [
+        {
+          "titulo": "Lubricacion - ChanonaTKD",
+          "dia": "Antes de cada entrenamiento",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Preparar articulaciones, movilidad general y cuerpo completo antes de iniciar el trabajo fuerte.",
+          "reps": "antes de cada entrenamiento"
+        }
+      ],
+      "chanonaflexDias": "PRE-CHANONAFLEX: LUNES - MIÉRCOLES - VIERNES / CHANONAFLEX BÁSICO: MARTES - JUEVES - SÁBADO",
+      "isometricoDias": "LUNES - MIÉRCOLES - VIERNES / GLÚTEO + YOP NIVEL 1 + AP NIVEL 1",
+      "pateoDias": "VER PESTAÑA PATEO SI EL PROFESOR CHANONA LA ASIGNÓ",
+      "poomsaeDias": "NO ASIGNADO EN ESTE NIVEL",
+      "chanonaflex": [
+        {
+          "titulo": "Pre-Chanonaflex - Estiramiento inicial",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Preparar el cuerpo para flexibilidad sin perder alineación.",
+          "reps": "1 vez / según video"
+        },
+        {
+          "titulo": "Circuito Chanonaflex - Básico",
+          "dia": "MARTES - JUEVES - SÁBADO",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Trabajo base de flexibilidad con control y continuidad.",
+          "reps": "1 vez / según video"
+        }
+      ],
+      "isometrico": [
+        {
+          "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "GLÚTEO",
+            "FUERZA",
+            "CADERA"
+          ]
+        },
+        {
+          "titulo": "Isométrico Activo - Yop Chagui - Nivel 1",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "YOP CHAGUI",
+            "NIVEL 1"
+          ]
+        },
+        {
+          "titulo": "Isométrico Activo - Ap Chagui - Nivel 1",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "AP CHAGUI",
+            "NIVEL 1"
+          ]
+        }
+      ],
+      "pateoTecnico": [],
+      "poomsae": [],
+      "clasesGrabadas": [],
+      "indicacionesExtras": [
+        "Comenzaremos a combinar algunos ejercicios de esta sección con los de Avanzados para hacer la transición de manera progresiva.",
+        "Respeta los tiempos y las velocidades de poomsae que te dejo en su sección.",
+        "En Clases encontrarás los nuevos entrenamientos de pateo, flexibilidad y poomsae organizados por separado."
+      ],
+      "notasFinales": [
+        "¡Excelente trabajo este ciclo! Nos acercaremos progresivamente al nivel avanzado. Comunícate conmigo para que te indique cómo realizar esa transición.",
+        "Quedo atento a tus comentarios. ¡A entrenar con todo como se debe!"
+      ]
+    },
+    {
+      "id": "avanzados",
+      "titulo": "Avanzados",
+      "subtitulo": "Mayor exigencia / control fuerte",
+      "descripcion": "",
+      "recomendacion": "",
+      "frecuencias": [
+        "Calentamiento: antes de cada entrenamiento.",
+        "ChanonaFlex: lunes, miércoles y viernes / martes, jueves y sábado.",
+        "Isométrico activo: lunes, miércoles y viernes."
+      ],
+      "calentamientoTitulo": "Calentamiento y activación",
+      "calentamiento": [
+        {
+          "titulo": "Lubricacion - ChanonaTKD",
+          "dia": "Antes de cada entrenamiento",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Preparar articulaciones, movilidad general y cuerpo completo antes de iniciar el trabajo fuerte.",
+          "reps": "antes de cada entrenamiento"
+        }
+      ],
+      "chanonaflexDias": "PRE-CHANONAFLEX: LUNES - MIÉRCOLES - VIERNES / BÁSICO: MARTES - JUEVES - SÁBADO / DESDE PROPUESTA NIVEL 3: MARTES - JUEVES",
+      "isometricoDias": "LUNES - MIÉRCOLES - VIERNES / GLÚTEO + YOP NIVEL 2 + AP NIVEL 2",
+      "pateoDias": "VER PESTAÑA PATEO SI EL PROFESOR CHANONA LA ASIGNÓ",
+      "poomsaeDias": "NO ASIGNADO EN ESTE NIVEL",
+      "chanonaflex": [
+        {
+          "titulo": "Pre-Chanonaflex - Estiramiento inicial",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Preparar el cuerpo antes de exigir rango y control.",
+          "reps": "1 vez / según video"
+        },
+        {
+          "titulo": "Circuito Chanonaflex - Básico",
+          "dia": "MARTES - JUEVES - SÁBADO",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Mantener base y continuidad de flexibilidad.",
+          "reps": "1 vez / según video"
+        },
+        {
+          "titulo": "Chanonaflex Desde Propuesta - Nivel 3",
+          "dia": "MARTES - JUEVES",
+          "tipo": "video",
+          "url": "#muestra",
+          "enfoque": "Trabajo más exigente para rango, control y tolerancia progresiva.",
+          "reps": "1 vez / según video"
+        }
+      ],
+      "isometrico": [
+        {
+          "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "GLÚTEO",
+            "FUERZA",
+            "CADERA"
+          ]
+        },
+        {
+          "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "YOP CHAGUI",
+            "NIVEL 2"
+          ]
+        },
+        {
+          "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
+          "dia": "LUNES - MIÉRCOLES - VIERNES",
+          "tipo": "video",
+          "url": "#muestra",
+          "tags": [
+            "AP CHAGUI",
+            "NIVEL 2"
+          ]
+        }
+      ],
+      "pateoTecnico": [],
+      "poomsae": [],
+      "clasesGrabadas": [],
+      "indicacionesExtras": [
+        "Si quieres un reto extra, entra a Clases y prueba los nuevos entrenamientos de flexibilidad, pateo y poomsae. Están organizados por separado para que tengas una mejor experiencia.",
+        "Respeta los tiempos y las velocidades de poomsae que te dejo en su sección."
+      ],
+      "notasFinales": [
+        "¡Excelente trabajo este ciclo! Coméntame cualquier duda que te surja sobre el plan.",
+        "Quedo atento a tus comentarios. ¡A entrenar con todo como se debe!"
+      ]
+    },
+    {
+      "id": "pateo",
+      "titulo": "Pateo",
+      "subtitulo": "Común para intermedios y avanzados",
+      "descripcion": "",
+      "recomendacion": "",
+      "frecuencias": [
+        "Pateo técnico: lunes y miércoles / martes y jueves."
+      ],
+      "chanonaflexDias": "NO APLICA EN ESTA PESTAÑA",
+      "isometricoDias": "NO APLICA EN ESTA PESTAÑA",
+      "pateoDias": "Lunes y miércoles / Martes y jueves",
+      "poomsaeDias": "NO APLICA EN ESTA PESTAÑA",
+      "calentamiento": [],
+      "chanonaflex": [],
+      "isometrico": [],
+      "pateoTecnico": [
+        {
+          "titulo": "Torción de cadera con banda elástica",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Lunes y miércoles",
+          "enfoque": "Trabaja a máxima velocidad. Descansa 15 segundos entre series.",
+          "reps": "20 repeticiones / 4 series"
+        },
+        {
+          "titulo": "Ejercicio de fortalecimiento de tobillo con banda",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Lunes y miércoles",
+          "enfoque": "Realiza cada repetición extremadamente lento.",
+          "reps": "5 repeticiones por lado / 1 serie"
+        },
+        {
+          "titulo": "Balance Ap + Dollyo + Yop",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Lunes y miércoles",
+          "enfoque": "Cuida el equilibrio y el control durante la secuencia.",
+          "reps": "10 repeticiones por pierna / 2 series"
+        },
+        {
+          "titulo": "Ap Chagui Extension completa",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Lunes y miércoles",
+          "enfoque": "No tuerzas el torso ni subas los hombros. Mantén siempre extendida la pierna de apoyo.",
+          "reps": "30 repeticiones por pierna / 2 series"
+        },
+        {
+          "titulo": "Split de Yop Chagui",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Martes y jueves",
+          "enfoque": "Llega a tu máxima extensión sin modificar el glúteo ni la cadera. No debe doler la rodilla.",
+          "reps": "30 repeticiones / 2 series"
+        },
+        {
+          "titulo": "Yop Chagui + toque piso + equilibrio",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Martes y jueves",
+          "enfoque": "No muevas el pie de apoyo, aunque caiga la pierna que patea.",
+          "reps": "10 repeticiones por lado / 2 series"
+        },
+        {
+          "titulo": "Camara + L3 Koryo + L5 T5",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Martes y jueves",
+          "enfoque": "No muevas el pie de apoyo, aunque caiga la pierna que está arriba.",
+          "reps": "10 repeticiones por lado / 2 series"
+        },
+        {
+          "titulo": "Circuito Yop chagui con Bloque",
+          "tipo": "video",
+          "url": "#muestra",
+          "dia": "Martes y jueves",
+          "enfoque": "Mantente completamente firme en cada posición estática.",
+          "reps": "5 repeticiones por lado / 1 serie"
+        }
+      ],
+      "poomsae": [],
+      "clasesGrabadas": [],
+      "indicacionesExtras": [
+        "Los ejercicios y las repeticiones de este ciclo son más intensos. Tómalo con calma, reconoce tus límites y trabaja con el enfoque técnico y explosivo que buscamos."
+      ],
+      "notasFinales": [
+        "Manténme al tanto de cualquier duda sobre estos ejercicios. Como el trabajo es más exigente, es importante que me comentes cómo te sientes y si notas algo raro al ejecutarlos.",
+        "¡A darle con todo! Mucho éxito y disfruta del entrenamiento."
+      ]
+    },
+    {
+      "id": "poomsae",
+      "titulo": "Poomsae",
+      "subtitulo": "Líneas técnicas / clases grabadas",
+      "descripcion": "",
+      "recomendacion": "",
+      "frecuencias": [
+        "Poomsae: lunes a sábado."
+      ],
+      "chanonaflexDias": "NO APLICA EN ESTA PESTAÑA",
+      "isometricoDias": "NO APLICA EN ESTA PESTAÑA",
+      "pateoDias": "NO APLICA EN ESTA PESTAÑA",
+      "poomsaeDias": "Lunes a sábado",
+      "calentamiento": [],
+      "chanonaflex": [],
+      "isometrico": [],
+      "pateoTecnico": [],
+      "poomsae": [
+        {
+          "titulo": "Viernes 30 de Octubre de 2026",
+          "dia": "Viernes 30 de Octubre de 2026",
+          "enfoque": "Taeguk 4 (Línea 2): 10 min | Taeguk 5 (Línea 2): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Sábado 31 de Octubre de 2026",
+          "dia": "Sábado 31 de Octubre de 2026",
+          "enfoque": "Koryo (Línea 2): 10 min | Keumgang (Línea 2): 10 min | Poomsaes completas del día: Taeguk 4, Taeguk 5 y Koryo (4 series de las 3 seguidas a máxima velocidad de timing, con 1 minuto de descanso entre series)",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Lunes 2 de Noviembre de 2026",
+          "dia": "Lunes 2 de Noviembre de 2026",
+          "enfoque": "Keumgang (Línea 6): 10 min | Taeguk 4 (Línea 2): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Martes 3 de Noviembre de 2026",
+          "dia": "Martes 3 de Noviembre de 2026",
+          "enfoque": "Taeguk 5 (Línea 2): 10 min | Koryo (Línea 2): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Miércoles 4 de Noviembre de 2026",
+          "dia": "Miércoles 4 de Noviembre de 2026",
+          "enfoque": "Keumgang (Línea 2): 10 min | Keumgang (Línea 6): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Jueves 5 de Noviembre de 2026",
+          "dia": "Jueves 5 de Noviembre de 2026",
+          "enfoque": "Taeguk 4 (Línea 2): 10 min | Taeguk 5 (Línea 2): 10 min | Poomsaes completas del día: Taeguk 4, Taeguk 5 y Koryo (4 series de las 3 seguidas a máxima velocidad de timing, con 1 minuto de descanso entre series)",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Viernes 6 de Noviembre de 2026",
+          "dia": "Viernes 6 de Noviembre de 2026",
+          "enfoque": "Taeguk 4 (Línea 4): 10 min | Taeguk 5 (Línea 5): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Sábado 7 de Noviembre de 2026",
+          "dia": "Sábado 7 de Noviembre de 2026",
+          "enfoque": "Koryo (Línea 3): 10 min | Keumgang (Línea 4): 10 min | Poomsaes completas del día: Taeguk 4, Taeguk 5 y Koryo (4 series de las 3 seguidas a máxima velocidad de timing, con 1 minuto de descanso entre series)",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Lunes 9 de Noviembre de 2026",
+          "dia": "Lunes 9 de Noviembre de 2026",
+          "enfoque": "Taeguk 4 (Línea 4): 10 min | Taeguk 5 (Línea 5): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Martes 10 de Noviembre de 2026",
+          "dia": "Martes 10 de Noviembre de 2026",
+          "enfoque": "Koryo (Línea 3): 10 min | Keumgang (Línea 4): 10 min",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        },
+        {
+          "titulo": "Miércoles 11 de Noviembre de 2026",
+          "dia": "Miércoles 11 de Noviembre de 2026",
+          "enfoque": "Taeguk 4 (Línea 4): 10 min | Taeguk 5 (Línea 5): 10 min | Poomsaes completas del día: Taeguk 4, Taeguk 5 y Koryo (4 series de las 3 seguidas a máxima velocidad de timing, con 1 minuto de descanso entre series)",
+          "reps": "Respeta los tiempos, las series y los descansos indicados.",
+          "tipo": "info"
+        }
+      ],
+      "clasesGrabadas": [],
+      "indicacionesExtras": [
+        "Taeguk 4 — Línea 2: Procura mantener la espalda recta durante los giros, evitando inclinar el torso hacia delante al cambiar de dirección.",
+        "Taeguk 4 — Línea 2: En Sonnal Montong Makki, procura que ambas manos lleguen coordinadas a su posición final, evitando que una termine antes que la otra.",
+        "Taeguk 4 — Línea 2: Procura mantener las preparaciones compactas, evitando abrir demasiado los codos durante el recorrido de los brazos.",
+        "Taeguk 4 — Línea 2: Procura mejorar la coordinación entre la transición y la defensa, buscando que la posición y las manos terminen al mismo tiempo.",
+        "Taeguk 4 — Línea 4: En Ap Chagui, procura mantener la cabeza alineada con la espalda, evitando adelantar el torso durante la ejecución.",
+        "Taeguk 4 — Línea 4: Procura recoger completamente la pierna después de patear, manteniendo el equilibrio antes de realizar la siguiente transición.",
+        "Taeguk 4 — Línea 4: En los golpes, procura acelerar progresivamente los brazos y finalizar con un corte firme, evitando mantener una velocidad constante.",
+        "Taeguk 4 — Línea 4: Procura mantener el abdomen firme durante las transiciones, evitando que el torso se incline hacia delante al terminar los movimientos.",
+        "Taeguk 5 — Línea 2: Procura mantener la espalda recta durante los cambios de dirección, evitando adelantar la cabeza al realizar los giros.",
+        "Taeguk 5 — Línea 2: En las preparaciones, procura mantener los codos cerca del cuerpo, evitando llevar los brazos demasiado hacia atrás.",
+        "Taeguk 5 — Línea 2: Procura que las defensas terminen al mismo tiempo que la posición, evitando acomodar los brazos después de finalizar la transición.",
+        "Taeguk 5 — Línea 2: Procura realizar los giros utilizando la bola del pie, manteniendo el control del equilibrio durante el cambio de dirección.",
+        "Taeguk 5 — Línea 5: En los cambios de posición, procura mantener la cadera alineada con el torso, evitando que un lado se adelante demasiado.",
+        "Taeguk 5 — Línea 5: Procura mantener las preparaciones correctamente dirigidas, evitando abrir los brazos más de lo necesario.",
+        "Taeguk 5 — Línea 5: Procura darle mayor potencia a la entrada de la rodilla durante las transiciones hacia Ap Kubi, evitando simplemente dejar caer el cuerpo.",
+        "Taeguk 5 — Línea 5: Procura finalizar completamente cada técnica antes de comenzar la siguiente, manteniendo una separación clara entre los movimientos.",
+        "Koryo — Línea 2: En Yop Chagui, procura mantener el torso alineado con la cadera, evitando inclinar el cuerpo excesivamente para alcanzar mayor altura.",
+        "Koryo — Línea 2: Procura mantener la cabeza alineada con la espalda durante las patadas, evitando adelantar la cervical al momento de extender la pierna.",
+        "Koryo — Línea 2: Durante la recuperación de Yop Chagui, procura mantener los hombros estables, evitando llevarlos hacia delante al recoger la pierna.",
+        "Koryo — Línea 2: Procura controlar el equilibrio después de cada patada, manteniendo el abdomen activo antes de realizar la siguiente transición.",
+        "Koryo — Línea 3: Procura mantener la espalda recta durante los giros, evitando inclinar el torso hacia delante al cambiar de dirección.",
+        "Koryo — Línea 3: En las preparaciones de las defensas, procura que las manos realicen el recorrido completo, evitando acortar el movimiento para ganar velocidad.",
+        "Koryo — Línea 3: Procura mantener los codos correctamente alineados durante las técnicas, evitando abrirlos demasiado o llevarlos excesivamente hacia atrás.",
+        "Koryo — Línea 3: Procura mejorar el timing entre las transiciones y las técnicas, buscando que la posición y los brazos finalicen de manera coordinada.",
+        "Keumgang — Línea 2: Procura mantener el torso completamente alineado durante las transiciones, evitando desplazar la cabeza hacia delante.",
+        "Keumgang — Línea 2: En las preparaciones, procura mantener los brazos cerca del cuerpo, evitando realizar recorridos demasiado amplios.",
+        "Keumgang — Línea 2: Procura controlar la distribución del peso durante los cambios de posición, evitando desplazar el cuerpo antes de establecer correctamente el apoyo.",
+        "Keumgang — Línea 2: Procura mantener una coordinación precisa entre los brazos y las piernas, buscando que cada técnica termine junto con la posición.",
+        "Keumgang — Línea 4: En los giros, procura utilizar la bola del pie como punto de apoyo, manteniendo el torso erguido durante el cambio de dirección.",
+        "Keumgang — Línea 4: Procura mantener la cabeza alineada con la columna durante las transiciones, evitando inclinar el cuello para compensar la pérdida de equilibrio.",
+        "Keumgang — Línea 4: En las técnicas de defensa, procura realizar correctamente la preparación de ambos brazos antes de ejecutar el movimiento final.",
+        "Keumgang — Línea 4: Procura darle un corte definido a cada técnica, evitando continuar el movimiento de los brazos después de terminar la posición.",
+        "Keumgang — Línea 6: Procura mantener el abdomen firme durante las transiciones, evitando que el torso se incline hacia delante o hacia atrás.",
+        "Keumgang — Línea 6: En los cambios de dirección, procura mantener los pies correctamente orientados, evitando realizar ajustes innecesarios después de finalizar la posición.",
+        "Keumgang — Línea 6: Procura coordinar la preparación de los brazos con el desplazamiento del cuerpo, evitando ejecutar ambas acciones por separado.",
+        "Keumgang — Línea 6: Procura mantener un ritmo claro entre las técnicas, diferenciando correctamente los momentos de preparación, aceleración y finalización."
+      ],
+      "notasFinales": [
+        "Trabajaremos con poomsaes de competencia. Si en tu categoría no corresponden los Taeguks menores, puedes sustituirlos por una poomsae mayor; por ejemplo, Taebaek en lugar de Taeguk 4.",
+        "¡Excelente trabajo! Sigamos entrenando duro y dándole con todo como se debe."
+      ]
+    }
+  ]
+}

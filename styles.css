@@ -1,0 +1,296 @@
+:root{
+  --bg:#070707;
+  --panel:#0f0f0f;
+  --card:rgba(0,0,0,.25);
+  --card2:rgba(255,255,255,.035);
+  --text:#f2f2f2;
+  --muted:#a9a9a9;
+  --muted2:#858585;
+  --red:#ff1f1f;
+  --line:rgba(255,255,255,.08);
+  --shadow:0 18px 40px rgba(0,0,0,.55);
+  --radius:18px;
+  color-scheme:dark;
+}
+
+body.light{
+  --bg:#f7f7f7;
+  --panel:#ffffff;
+  --card:#ffffff;
+  --card2:rgba(0,0,0,.035);
+  --text:#101010;
+  --muted:#606060;
+  --muted2:#777;
+  --line:rgba(0,0,0,.12);
+  --shadow:0 16px 35px rgba(0,0,0,.12);
+  color-scheme:light;
+}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{min-height:100%;width:100%;overflow-x:hidden}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--text);
+  background:#050505;
+  font-size:16px;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(1200px 500px at 20% -10%, rgba(255,31,31,.22), transparent 60%),
+    radial-gradient(900px 450px at 90% 10%, rgba(255,31,31,.14), transparent 60%),
+    linear-gradient(180deg,#050505,#070707 45%,#050505);
+}
+body.light{background:#f7f7f7}
+body.light::before{
+  background:
+    radial-gradient(1200px 500px at 20% -10%, rgba(255,31,31,.10), transparent 60%),
+    linear-gradient(180deg,#fff,#f7f7f7 55%,#fff);
+}
+
+button,input,a{font:inherit}
+a{color:inherit}
+button{cursor:pointer}
+
+.appShell{
+  width:100%;
+  max-width:1500px;
+  margin:0 auto;
+  padding:clamp(10px,2vw,16px);
+}
+.hero{display:flex;flex-direction:column;gap:16px;margin-bottom:16px}
+.topbar,.heroGrid,.brand,.sectionHead,.chipRow,.heroActions,.timerControls,.botForm,.customTime{display:flex;align-items:center}
+.topbar{
+  justify-content:space-between;
+  gap:12px;
+  border:1px solid var(--line);
+  background:linear-gradient(90deg,rgba(255,31,31,.10),rgba(0,0,0,.15));
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:14px 16px;
+}
+.brand{gap:12px;text-decoration:none;color:var(--text);min-width:0}
+.logoImg{width:48px;height:48px;flex:0 0 48px;border-radius:14px;object-fit:cover;border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 20px rgba(255,31,31,.18);background:rgba(255,31,31,.08)}
+.brandText h1{font-size:16px;margin:0;letter-spacing:.6px;white-space:nowrap}
+.brandText p{margin:2px 0 0;color:var(--muted);font-size:12px}
+
+.heroGrid{align-items:stretch;gap:16px;width:100%}
+.studentCard,.renewalCard,.section,.toolCard,.loaderCard,.todayCheckPanel{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.studentCard{flex:1;padding:clamp(18px,3vw,24px);position:relative}
+.studentCard::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--red)}
+.eyebrow{margin:0 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:900}
+h2{margin:0;font-size:clamp(28px,4vw,54px);line-height:1;letter-spacing:-.05em;overflow-wrap:anywhere}
+h3{margin:0;font-size:18px;letter-spacing:.2px;overflow-wrap:anywhere}
+.sub,.goal,.motivation,.loaderSub,.renewalCard p{color:var(--muted);line-height:1.45}
+.sub{margin-top:8px;font-size:14px}
+.goal{margin:18px 0 0;font-size:16px;max-width:900px}
+.chipRow{gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font-size:12px;padding:7px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);line-height:1.25}
+.chip.red{border-color:rgba(255,31,31,.55);background:rgba(255,31,31,.10)}
+.heroActions{gap:10px;flex-wrap:wrap;margin-top:18px}
+.renewalCard{width:min(100%,410px);padding:18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:start;background:linear-gradient(135deg,rgba(255,31,31,.14),var(--card))}
+.motivationCard{grid-template-columns:auto 1fr}
+.motivationCard p{margin:10px 0;line-height:1.5}
+.motivationCard small{color:var(--muted);line-height:1.4}
+.cardIcon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;border:1px solid var(--line);background:rgba(255,31,31,.10)}
+
+.main{border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.content{padding:clamp(12px,2vw,16px);display:flex;flex-direction:column;gap:14px;width:100%}
+.layoutGrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:14px}
+.section{scroll-margin-top:16px;width:100%}
+.sectionHead{padding:14px 16px;border-bottom:1px solid var(--line);justify-content:space-between;gap:10px;background:rgba(255,255,255,.03)}
+.sectionBody{padding:14px 16px;color:var(--muted);font-size:14px;line-height:1.45}
+.sectionBody ul,.sectionBody ol{margin:0;padding-left:22px}
+.sectionBody li{margin:7px 0;line-height:1.45}
+.sectionActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+.btn,.action,.dayCard,.timeBtn,.bigCheckBtn,.quickQuestions button{
+  cursor:pointer;
+  position:relative;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:rgba(0,0,0,.25);
+  color:var(--text);
+  border-radius:14px;
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  transition:.18s transform,.18s border,.18s background,.18s box-shadow;
+  user-select:none;
+}
+.btn{padding:12px}
+.action{padding:11px 13px;font-size:14px}
+.smallAction{min-height:38px;padding:8px 10px}
+.themeBtn{min-height:46px;flex:0 0 auto}
+.action.primary,.bigCheckBtn{border-color:rgba(255,31,31,.80);background:linear-gradient(180deg,rgba(255,31,31,.25),rgba(0,0,0,.20));color:#fff}
+.btn::before,.action::before,.dayCard::before,.timeBtn::before,.bigCheckBtn::before,.quickQuestions button::before{content:"";position:absolute;left:12px;right:12px;top:0;height:2px;border-radius:999px;background:var(--red);transform:scaleX(0);transition:transform .18s ease}
+.btn:hover,.action:hover,.dayCard:hover,.timeBtn:hover,.bigCheckBtn:hover,.quickQuestions button:hover{transform:translateY(-1px);border-color:rgba(255,31,31,.55);background:rgba(255,31,31,.06);box-shadow:0 10px 22px rgba(255,31,31,.10)}
+.btn:hover::before,.action:hover::before,.dayCard:hover::before,.timeBtn:hover::before,.bigCheckBtn:hover::before,.quickQuestions button:hover::before{transform:scaleX(1)}
+body.light .btn,body.light .action,body.light .dayCard,body.light .timeBtn,body.light .bigCheckBtn,body.light .quickQuestions button{background:#0b0b0b;color:#fff;border-color:rgba(0,0,0,.20)}
+body.light .action.primary,body.light .bigCheckBtn{background:linear-gradient(180deg,rgba(255,31,31,.85),#0b0b0b);border-color:rgba(255,31,31,.80)}
+
+.weekGrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.dayCard{min-height:84px;padding:10px;display:grid;place-items:center;text-align:center;font-weight:900;line-height:1.15}
+.dayCard span{font-size:26px}
+.dayCard small{color:var(--muted);font-size:11px;text-transform:lowercase;font-weight:700}
+.dayCard.done{border-color:rgba(35,197,94,.45);background:rgba(35,197,94,.10)}
+.dayCard.today{outline:3px solid rgba(255,31,31,.38)}
+.pill{padding:7px 10px;border:1px solid var(--line);border-radius:999px;font-size:12px;background:rgba(0,0,0,.25);white-space:nowrap}
+
+.timerDisplay{font-size:clamp(52px,10vw,104px);font-weight:950;line-height:1;text-align:center;letter-spacing:-.08em;margin:18px 0;color:var(--text)}
+.timerDisplay.finished{animation:softPulse .65s ease both}
+.timerPresets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.timeBtn{min-height:52px;font-weight:900}
+.customTime{gap:8px;flex-wrap:wrap;margin-top:10px}
+.customTime label{font-size:12px;color:var(--muted);font-weight:800;text-transform:lowercase}
+.customTime input{width:110px;min-height:44px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:0 12px;font-weight:800}
+.timerControls{gap:8px;flex-wrap:wrap;margin-top:12px}
+.timerControls>*{flex:1}
+.timerDone{margin-top:12px;padding:12px 14px;border-radius:14px;border:1px solid rgba(35,197,94,.55);background:rgba(35,197,94,.16);font-weight:900;text-align:center}
+@keyframes softPulse{0%{transform:scale(1)}45%{transform:scale(1.025);color:var(--red)}100%{transform:scale(1)}}
+
+.botMessages{min-height:190px;max-height:320px;overflow:auto;display:grid;gap:10px;padding:12px;border:1px solid var(--line);border-radius:16px;background:rgba(0,0,0,.16)}
+.botBubble,.userBubble{width:fit-content;max-width:94%;padding:12px 14px;border-radius:16px;line-height:1.45;font-size:14px}
+.botBubble{background:var(--panel);border:1px solid var(--line)}
+.userBubble{justify-self:end;background:var(--red);color:#fff}
+.botForm{gap:8px;margin-top:10px}
+.botForm input{flex:1;min-height:50px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:0 14px;font-size:14px}
+.quickQuestions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quickQuestions button{min-height:40px;padding:8px 10px;font-size:13px}
+
+.cardsGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.itemRow{border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,31,31,.06),rgba(0,0,0,.18));border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px;width:100%}
+.itemTop{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.itemTitle{margin:0;font-size:15px;color:var(--text);font-weight:900;line-height:1.25;overflow-wrap:anywhere}
+.badgeRow{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.badge{font-size:10px;padding:5px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:rgba(0,0,0,.18);text-transform:uppercase;letter-spacing:.02em}
+.badge.red{border-color:rgba(255,31,31,.38);background:rgba(255,31,31,.08);color:var(--muted)}
+.badge.ok{border-color:rgba(35,197,94,.28);background:rgba(35,197,94,.08);color:var(--muted)}
+.badge.warn{border-color:rgba(245,158,11,.28);background:rgba(245,158,11,.08);color:var(--muted)}
+.meta{
+  margin:5px 0 0;
+  color:var(--muted2);
+  font-size:12px;
+  line-height:1.35;
+  font-weight:500;
+  text-transform:lowercase;
+}
+.meta b{
+  color:var(--muted2);
+  font-size:12px;
+  font-weight:700;
+  text-transform:lowercase;
+}
+.daysMeta{
+  padding:0;
+  border:0;
+  background:transparent;
+  margin-top:6px;
+}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+
+.todayCheckPanel{padding:18px;background:linear-gradient(135deg,rgba(255,31,31,.14),var(--card));scroll-margin-top:16px}
+.bigCheckBtn{width:100%;min-height:74px;font-size:clamp(18px,3vw,26px);font-weight:950;margin-top:8px;text-align:center;line-height:1.15}
+.bigCheckBtn.done{background:linear-gradient(180deg,rgba(35,197,94,.95),rgba(0,0,0,.20));border-color:rgba(35,197,94,.70)}
+.empty{color:var(--muted);padding:12px;border:1px dashed var(--line);border-radius:14px;font-size:13px}
+.loaderCard{padding:16px}
+.loaderTitle{font-size:16px;color:var(--text);font-weight:900}
+.loaderSub{margin-top:6px;font-size:13px}
+
+@media(max-width:980px){
+  .appShell{max-width:760px}
+  .heroGrid,.layoutGrid{display:grid;grid-template-columns:1fr}
+  .renewalCard{width:100%}
+  .cardsGrid{grid-template-columns:1fr}
+  h2{font-size:clamp(30px,7vw,46px)}
+}
+
+@media(max-width:680px){
+  body{font-size:15px}
+  .appShell{padding:10px;max-width:100%}
+  .topbar{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:10px;
+    padding:12px;
+    border-radius:16px;
+  }
+  .brand{
+    width:100%;
+    max-width:100%;
+    justify-content:flex-start;
+    align-items:center;
+  }
+  .logoImg{width:42px;height:42px;flex:0 0 42px;border-radius:12px}
+  .brandText{flex:1 1 auto;min-width:0}
+  .brandText h1{font-size:14px;white-space:normal;line-height:1.15;overflow-wrap:anywhere}
+  .brandText p{display:none}
+  .themeBtn{
+    width:100% !important;
+    min-height:42px;
+    padding:10px 11px;
+    font-size:13px;
+    justify-self:stretch;
+  }
+  .studentCard{padding:18px;border-radius:16px}
+  h2{font-size:clamp(28px,9vw,38px);letter-spacing:-.04em;line-height:1.05}
+  h3{font-size:16px}
+  .goal{font-size:14px;margin-top:14px}
+  .sub{font-size:12px}
+  .chipRow{display:flex;gap:6px;margin-top:12px}
+  .chip{font-size:11px;padding:6px 8px;max-width:100%;overflow-wrap:anywhere}
+  .heroActions,.timerControls,.botForm,.customTime{display:grid;grid-template-columns:1fr;width:100%}
+  .action,.btn{width:100%;min-height:46px;font-size:13px;text-align:center}
+  .renewalCard{grid-template-columns:1fr;padding:14px;border-radius:16px}
+  .cardIcon{width:42px;height:42px}
+  .main{border-radius:16px}
+  .content{padding:10px;gap:12px}
+  .section,.todayCheckPanel{border-radius:16px}
+  .sectionHead{padding:12px 13px}
+  .sectionBody{padding:12px 13px;font-size:13px}
+  .eyebrow{font-size:10px;letter-spacing:.10em}
+  .weekGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .dayCard{min-height:76px;padding:8px;border-radius:13px}
+  .dayCard span{font-size:22px}
+  .dayCard strong{font-size:13px}
+  .dayCard small{font-size:10px}
+  .timerDisplay{font-size:clamp(50px,18vw,76px);margin:14px 0;letter-spacing:-.06em}
+  .timerPresets{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .timeBtn{min-height:48px;font-size:13px}
+  .customTime input{width:100%;font-size:14px}
+  .itemTop{display:grid;gap:8px}
+  .badgeRow{justify-content:flex-start;gap:6px}
+  .itemRow{padding:12px;border-radius:15px}
+  .itemTitle{font-size:14px}
+  .meta,.meta b{font-size:11px;color:var(--muted2)}
+  .actions .action{width:100%}
+  .botBubble,.userBubble{font-size:13px;max-width:100%}
+  .botMessages{min-height:160px;max-height:280px}
+  .quickQuestions{display:grid;grid-template-columns:1fr}
+  .quickQuestions button{width:100%;font-size:12px}
+  .todayCheckPanel{padding:14px}
+  .bigCheckBtn{min-height:70px;font-size:18px;border-radius:16px}
+}
+
+@media(max-width:380px){
+  .appShell{padding:8px}
+  .topbar{gap:8px;padding:10px}
+  h2{font-size:26px}
+  .chip{font-size:10px}
+  .weekGrid{gap:6px}
+  .dayCard{min-height:70px}
+  .timerDisplay{font-size:48px}
+}
+.rafaDayNav { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:18px; padding:12px; border:1px solid rgba(255,255,255,.16); border-radius:18px; background:rgba(145,20,30,.16); backdrop-filter:blur(12px); }
+.rafaDayNav strong { text-align:center; }
+.rafaDayNav button:disabled { opacity:.4; cursor:not-allowed; }
+body.light .rafaDayNav { background:rgba(183,18,35,.10); border-color:rgba(150,10,20,.25); }
+@media(max-width:480px) { .rafaDayNav { gap:6px; padding:8px; } .rafaDayNav .action { padding:9px; font-size:.85rem; } .rafaDayNav strong { font-size:.87rem; } }

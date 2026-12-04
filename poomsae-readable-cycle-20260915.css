@@ -1,0 +1,139 @@
+/* ChanonaTKD • Poomsae readable layout • Cycle Sep 15–29, 2026 */
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeSchedule{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:14px;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayCard{
+  border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,31,31,.07),rgba(0,0,0,.20));
+  border-radius:18px;
+  overflow:hidden;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayHead{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:14px 16px;
+  border-bottom:1px solid var(--line);
+  background:rgba(255,31,31,.045);
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayDate{
+  margin:0;
+  color:var(--text);
+  font-size:17px;
+  line-height:1.2;
+  font-weight:950;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayCount{
+  flex:0 0 auto;
+  padding:6px 9px;
+  border:1px solid rgba(255,31,31,.38);
+  border-radius:999px;
+  color:var(--muted);
+  background:rgba(255,31,31,.07);
+  font-size:11px;
+  font-weight:800;
+  white-space:nowrap;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:10px;
+  padding:12px;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeTask{
+  position:relative;
+  min-height:92px;
+  padding:12px 13px 12px 15px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:rgba(255,255,255,.035);
+  overflow:hidden;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeTask::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:10px;
+  bottom:10px;
+  width:3px;
+  border-radius:999px;
+  background:var(--red);
+  opacity:.82;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskTitle{
+  margin:0;
+  color:var(--text);
+  font-size:14px;
+  line-height:1.25;
+  font-weight:900;
+  overflow-wrap:anywhere;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskSub{
+  margin:6px 0 0;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.35;
+  font-weight:750;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskDetail{
+  margin:7px 0 0;
+  color:var(--muted2);
+  font-size:12.5px;
+  line-height:1.4;
+  font-weight:550;
+  overflow-wrap:anywhere;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayNote{
+  margin:0 12px 12px;
+  padding:9px 11px;
+  border-radius:12px;
+  border:1px dashed var(--line);
+  color:var(--muted);
+  background:rgba(0,0,0,.14);
+  font-size:11.5px;
+  line-height:1.4;
+}
+
+:is(#poomsae, #tab-poomsae-cronograma) .poomsaeEmpty{
+  padding:15px;
+  border:1px dashed var(--line);
+  border-radius:14px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+body.light :is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayCard{
+  background:linear-gradient(180deg,rgba(255,31,31,.045),rgba(255,255,255,.72));
+}
+body.light :is(#poomsae, #tab-poomsae-cronograma) .poomsaeTask{
+  background:rgba(0,0,0,.025);
+}
+body.light :is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayNote{
+  background:rgba(0,0,0,.02);
+}
+
+@media(max-width:720px){
+  :is(#poomsae, #tab-poomsae-cronograma) .sectionBody{padding:10px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeSchedule{gap:11px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayHead{padding:13px 14px;align-items:flex-start;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayDate{font-size:16px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskGrid{grid-template-columns:1fr;padding:10px;gap:8px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeTask{min-height:0;padding:11px 12px 11px 14px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskTitle{font-size:14px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeTaskDetail{font-size:12.5px;}
+  :is(#poomsae, #tab-poomsae-cronograma) .poomsaeDayNote{margin:0 10px 10px;}
+}

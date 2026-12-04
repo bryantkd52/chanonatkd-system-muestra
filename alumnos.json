@@ -1,0 +1,8 @@
+{
+  "chanonatkd_system": {
+    "nombre": "ChanonaTKD System",
+    "plan": "plan_chanonatkd_system.json",
+    "plan_activo": "System",
+    "objetivo_proximo": "Entrena a tu ritmo"
+  }
+}
